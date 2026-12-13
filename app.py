@@ -64,12 +64,12 @@ with tab1:
         st.subheader("Semester 1")
         s1_enr = st.number_input("Units enrolled (sem 1)", 0, 30, 5)
         s1_app = st.number_input("Units approved (sem 1)", 0, 30, 3)
-        gpa1 = st.slider("GPA (sem 1)", 0.0, 20.0, 12.0, 0.1)
+        gpa1 = st.slider("GPA (sem 1)", 0.0, 10.0, 8.0, 0.1)
     with c3:
         st.subheader("Semester 2 & behaviour")
         s2_enr = st.number_input("Units enrolled (sem 2)", 0, 30, 5)
         s2_app = st.number_input("Units approved (sem 2)", 0, 30, 3)
-        gpa2 = st.slider("GPA (sem 2)", 0.0, 20.0, 12.0, 0.1)
+        gpa2 = st.slider("GPA (sem 2)", 0.0, 10.0, 8.0, 0.1)
         attendance = st.slider("Attendance %", 0.0, 100.0, 75.0, 0.5)
         failed = st.number_input("Failed courses", 0, 15, 2)
 
